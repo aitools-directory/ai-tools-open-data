@@ -26,6 +26,9 @@ FIXED = [
     dict(page=f"{SITE}/free-tier/", prefix="free-tier-limits", out="free-tier-limits.csv",
          label="Free-tier index",
          what="Free-plan limits for AI tools, one row per limit"),
+    dict(page=f"{SITE}/ai-vs-human-employee-cost/", prefix="ai-vs-human-employee-cost", out="ai-vs-human-employee-cost.csv",
+         label="AI vs human employee cost",
+         what="Cost of one task done by an AI tool versus a US employee, one row per job"),
 ]
 # Monthly price re-check posts: /blog/ai-tool-price-changes-<month>-<year>/, one file per month.
 PRICE_POST = re.compile(r"/blog/ai-tool-price-changes-[a-z]+-\d{4}/$")
