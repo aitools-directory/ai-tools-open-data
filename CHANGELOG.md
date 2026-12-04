@@ -1,0 +1,8 @@
+# Changelog
+
+## 2026-12 (first release)
+
+- `ai-tool-graveyard.csv`: 60 tools, re-checked 3 Dec 2026.
+- `renamed-ai-tools.csv`: 63 renames, checked up to 3 Dec 2026.
+- `free-tier-limits.csv`: 90 tools, 235 limits, read in November 2026.
+- `price-rechecks-2026-11.csv`: 423 plans from 73 vendors, reads from 20 Oct to 30 Nov 2026.
