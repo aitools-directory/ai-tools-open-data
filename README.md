@@ -28,7 +28,7 @@ The research and drafting are AI-assisted. A person reads the pages before they 
 
 ## Updates
 
-This repository updates itself. Once a day a GitHub Action (`.github/workflows/sync.yml`) runs `scripts/sync.py`, which reads each page above, downloads the CSV that page currently links, and commits it if anything changed. Each month's price re-check post adds its own `price-rechecks-YYYY-MM.csv`. The graveyard, renames and free-tier files keep the same names, so links to them keep working. Every update is listed in `CHANGELOG.md`, and the git history shows exactly which rows changed.
+This repository updates itself. Every hour a GitHub Action (`.github/workflows/sync.yml`) runs `scripts/sync.py`, which reads each page above, downloads the CSV that page currently links, and commits it if anything changed. Each month's price re-check post adds its own `price-rechecks-YYYY-MM.csv`. The graveyard, renames, free-tier and AI vs human cost files keep the same names, so links to them keep working. Every update is listed in `CHANGELOG.md`, and the git history shows exactly which rows changed.
 
 ## Licence
 
