@@ -6,12 +6,14 @@ Every row carries the date we read it and the page we read it from. These facts 
 
 ## Files
 
-| File | What it holds | Rows | Last read | Page |
+<!-- files:start -->
+| File | What it holds | Rows | Source file on the site | Page |
 |---|---|---|---|---|
-| `data/ai-tool-graveyard.csv` | AI tools that shut down, were retired after an acquisition, or whose website is gone or broken | 60 | re-checked 3 Dec 2026 | [AI Tool Graveyard](https://www.aitools-directory.com/ai-tool-graveyard/) |
-| `data/renamed-ai-tools.csv` | AI tools that changed their name, with the old name, the new name and the evidence | 63 | checked up to 3 Dec 2026 | [Renamed AI tools](https://www.aitools-directory.com/renamed-ai-tools/) |
-| `data/free-tier-limits.csv` | Free-plan limits for 90 AI tools, one row per limit | 235 | read in November 2026 | [Free-tier index](https://www.aitools-directory.com/free-tier/) |
-| `data/price-rechecks-2026-11.csv` | 423 paid-plan prices from 73 vendors, read twice to see what moved | 423 | 20 Oct to 30 Nov 2026 | [AI tool price changes, November 2026](https://www.aitools-directory.com/blog/ai-tool-price-changes-november-2026/) |
+| `data/ai-tool-graveyard.csv` | AI tools that shut down, were retired after an acquisition, or whose website is gone or broken | 60 | `ai-tool-graveyard-2026-12-04.csv` | [AI Tool Graveyard](https://www.aitools-directory.com/ai-tool-graveyard/) |
+| `data/renamed-ai-tools.csv` | AI tools that changed their name, with the old name, the new name and the evidence | 63 | `renamed-ai-tools-2026-12-03-v4.csv` | [Renamed AI tools](https://www.aitools-directory.com/renamed-ai-tools/) |
+| `data/free-tier-limits.csv` | Free-plan limits for AI tools, one row per limit | 235 | `free-tier-limits-2026-11-29.csv` | [Free-tier index](https://www.aitools-directory.com/free-tier/) |
+| `data/price-rechecks-2026-11.csv` | Paid-plan prices read twice from vendors' pricing pages to see what moved | 423 | `ai-tool-price-rechecks-2026-11-v2.csv` | [AI tool price changes, 2026-11](https://www.aitools-directory.com/blog/ai-tool-price-changes-november-2026/) |
+<!-- files:end -->
 
 Each row in the graveyard and renames files has a `page_anchor` column that links to that row on the site.
 
@@ -26,7 +28,7 @@ The research and drafting are AI-assisted. A person reads the pages before they 
 
 ## Updates
 
-We add a new price re-check file each month and refresh the other three when their pages change. File names for the graveyard, renames and free-tier data stay the same, so links keep working. See `CHANGELOG.md`.
+This repository updates itself. Once a day a GitHub Action (`.github/workflows/sync.yml`) runs `scripts/sync.py`, which reads each page above, downloads the CSV that page currently links, and commits it if anything changed. Each month's price re-check post adds its own `price-rechecks-YYYY-MM.csv`. The graveyard, renames and free-tier files keep the same names, so links to them keep working. Every update is listed in `CHANGELOG.md`, and the git history shows exactly which rows changed.
 
 ## Licence
 
