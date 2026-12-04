@@ -9,7 +9,7 @@ Every row carries the date we read it and the page we read it from. These facts 
 <!-- files:start -->
 | File | What it holds | Rows | Source file on the site | Page |
 |---|---|---|---|---|
-| `data/ai-tool-graveyard.csv` | AI tools that shut down, were retired after an acquisition, or whose website is gone or broken | 62 | `ai-tool-graveyard-2026-12-04-v2.csv` | [AI Tool Graveyard](https://www.aitools-directory.com/ai-tool-graveyard/) |
+| `data/ai-tool-graveyard.csv` | AI tools that shut down, were retired after an acquisition, or whose website is gone or broken | 65 | `ai-tool-graveyard-2026-12-04-v3.csv` | [AI Tool Graveyard](https://www.aitools-directory.com/ai-tool-graveyard/) |
 | `data/renamed-ai-tools.csv` | AI tools that changed their name, with the old name, the new name and the evidence | 63 | `renamed-ai-tools-2026-12-03-v4.csv` | [Renamed AI tools](https://www.aitools-directory.com/renamed-ai-tools/) |
 | `data/free-tier-limits.csv` | Free-plan limits for AI tools, one row per limit | 235 | `free-tier-limits-2026-11-29.csv` | [Free-tier index](https://www.aitools-directory.com/free-tier/) |
 | `data/ai-vs-human-employee-cost.csv` | Cost of one task done by an AI tool versus a US employee, one row per job | 22 | `ai-vs-human-employee-cost-2026-12-03-v3.csv` | [AI vs human employee cost](https://www.aitools-directory.com/ai-vs-human-employee-cost/) |

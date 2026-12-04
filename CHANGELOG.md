@@ -2,6 +2,10 @@
 
 ## 2026-12-04 (sync)
 
+- `data/ai-tool-graveyard.csv`: 65 rows, from `ai-tool-graveyard-2026-12-04-v3.csv`.
+
+## 2026-12-04 (sync)
+
 - `data/ai-tool-graveyard.csv`: 62 rows, from `ai-tool-graveyard-2026-12-04-v2.csv`.
 
 ## 2026-12-04 (sync)
