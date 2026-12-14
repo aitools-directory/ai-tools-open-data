@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 (sync)
+
+- `data/ai-tool-graveyard.csv`: 75 rows, from `ai-tool-graveyard-2026-12-14.csv`.
+- `data/renamed-ai-tools.csv`: 62 rows, from `renamed-ai-tools-2026-12-14.csv`.
+
 ## 2026-12-04 (sync)
 
 - `data/ai-tool-graveyard.csv`: 65 rows, from `ai-tool-graveyard-2026-12-04-v3.csv`.
