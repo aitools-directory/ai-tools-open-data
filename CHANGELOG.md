@@ -2,6 +2,10 @@
 
 ## 2026-12-14 (sync)
 
+- `data/renamed-ai-tools.csv`: 72 rows, from `renamed-ai-tools-2026-12-14-v2.csv`.
+
+## 2026-12-14 (sync)
+
 - `data/ai-tool-graveyard.csv`: 75 rows, from `ai-tool-graveyard-2026-12-14.csv`.
 - `data/renamed-ai-tools.csv`: 62 rows, from `renamed-ai-tools-2026-12-14.csv`.
 
